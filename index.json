@@ -1,0 +1,18 @@
+{
+ "v": 1,
+ "updated": "2026-12-27",
+ "level": "village",
+ "crs": "WGS84",
+ "note": "Ai520 村级坐标包。字段 [村码, 村名, 乡镇码, 县码, 经度, 纬度]；x=0 表示暂无坐标。",
+ "provinces": [
+  {
+   "code": "53",
+   "name": "云南省",
+   "file": "53/village.dat",
+   "count": 14888,
+   "withCoord": 13098,
+   "bytes": 243303,
+   "sha256": "680655350e9110eb431f22b592db86827afa53e26c4159440e898a471074eedf"
+  }
+ ]
+}
